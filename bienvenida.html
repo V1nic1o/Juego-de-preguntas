@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Carrera de la Fe - Bienvenida</title>
+  <link rel="stylesheet" href="css/bienvenida.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+</head>
+<body>
+  <div class="contenedor-principal">
+    <!-- Columna izquierda: contenido del juego -->
+    <div class="contenido-texto fade-in">
+      <h1>🏁 Carrera de la Fe</h1>
+      <p>
+        Este es un juego educativo para reforzar tus conocimientos religiosos.<br />
+        Avanza en el tablero respondiendo preguntas correctamente.<br />
+        ¡El primero en llegar a la meta gana!
+      </p>
+      <button onclick="window.location.href='jugadores.html'">Comenzar</button>
+    </div>
+
+    <!-- Columna derecha: animación Lottie -->
+    <div class="animacion-lottie" id="animacionBienvenida"></div>
+  </div>
+
+  <script>
+    lottie.loadAnimation({
+      container: document.getElementById('animacionBienvenida'),
+      renderer: 'svg',
+      loop: true,
+      autoplay: true,
+      path: 'assets/animaciones/bienvenida.json'
+    });
+  </script>
+</body>
+</html>

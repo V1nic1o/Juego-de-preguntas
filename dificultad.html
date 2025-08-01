@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Seleccionar Dificultad</title>
+  <link rel="stylesheet" href="css/dificultad.css" />
+</head>
+<body>
+  <div class="contenedor">
+    <h1>🎯 Selecciona la dificultad del juego</h1>
+
+    <div class="tarjetas-dificultad">
+      <div class="tarjeta" data-dificultad="facil">
+        <h2>😌 Fácil</h2>
+        <p>Preguntas básicas para todos los públicos.</p>
+      </div>
+      <div class="tarjeta" data-dificultad="intermedio">
+        <h2>🤔 Intermedio</h2>
+        <p>Desafíos moderados para pensar un poco más.</p>
+      </div>
+      <div class="tarjeta" data-dificultad="dificil">
+        <h2>😅 Difícil</h2>
+        <p>Solo los más sabios podrán con estas preguntas.</p>
+      </div>
+    </div>
+
+    <button id="iniciarJuego" disabled>Iniciar Juego</button>
+  </div>
+
+  <script>
+    let dificultadSeleccionada = null;
+    const tarjetas = document.querySelectorAll(".tarjeta");
+    const btnIniciar = document.getElementById("iniciarJuego");
+
+    tarjetas.forEach((card) => {
+      card.addEventListener("click", () => {
+        tarjetas.forEach(t => t.classList.remove("seleccionada"));
+        card.classList.add("seleccionada");
+        dificultadSeleccionada = card.dataset.dificultad;
+        btnIniciar.disabled = false;
+      });
+    });
+
+    btnIniciar.addEventListener("click", () => {
+      if (!dificultadSeleccionada) return;
+      localStorage.setItem("dificultad", dificultadSeleccionada);
+      window.location.href = "index.html"; // aquí redirige al juego
+    });
+  </script>
+</body>
+</html>

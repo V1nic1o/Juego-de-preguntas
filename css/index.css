@@ -1,0 +1,110 @@
+/* Fondo general agradable, pastel suave */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #f0f4ff, #eaf6ff, #fff7f0);
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding-top: 40px;
+}
+
+/* Contenedor principal */
+.contenedor {
+  width: 100%;
+  max-width: 1300px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Título principal */
+.titulo {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  background: linear-gradient(to right, #3b82f6, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Layout general del juego */
+.layout-juego {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .layout-juego {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .contenedor-tablero {
+    flex: 1;
+    min-width: 280px;
+    max-width: 100%;
+  }
+
+  .interaccion {
+    flex: 1;
+    max-width: 40%;
+  }
+}
+
+/* Tablero ocupa más espacio y es responsivo */
+.contenedor-tablero {
+  width: 100%;
+}
+
+/* Bloque de pregunta */
+.bloque-pregunta {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+  background: #e0f2fe;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 115, 255, 0.1);
+}
+
+/* Opciones de respuesta */
+.bloque-opciones button {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  color: #1e3a8a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.bloque-opciones button:hover {
+  background-color: #dbeafe;
+  border-color: #3b82f6;
+  transform: scale(1.02);
+}
+
+/* Mensaje inferior */
+.mensaje-juego {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #334155;
+  margin-top: 20px;
+  background-color: #f1f5f9;
+  padding: 10px 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}

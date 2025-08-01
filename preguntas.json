@@ -1,0 +1,911 @@
+[
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue tragado por un gran pez?",
+    "opciones": ["Moisés", "Jonás", "Pedro"],
+    "respuesta": "Jonás"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántos mandamientos dio Dios a Moisés?",
+    "opciones": ["5", "10", "12"],
+    "respuesta": "10"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Dónde nació Jesús?",
+    "opciones": ["Jerusalén", "Belén", "Nazaret"],
+    "respuesta": "Belén"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién construyó el arca?",
+    "opciones": ["Moisés", "David", "Noé"],
+    "respuesta": "Noé"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue el primer hombre?",
+    "opciones": ["Adán", "Abraham", "Moisés"],
+    "respuesta": "Adán"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llamaba la esposa de Adán?",
+    "opciones": ["Sara", "Eva", "María"],
+    "respuesta": "Eva"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántos días tardó Dios en crear el mundo?",
+    "opciones": ["3", "6", "7"],
+    "respuesta": "6"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué día descansó Dios?",
+    "opciones": ["Sexto", "Séptimo", "Octavo"],
+    "respuesta": "Séptimo"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué hizo Eva que no debía?",
+    "opciones": ["Comió del fruto prohibido", "Cazó un animal", "Construyó una casa"],
+    "respuesta": "Comió del fruto prohibido"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién venció al gigante Goliat?",
+    "opciones": ["Saúl", "Samuel", "David"],
+    "respuesta": "David"
+  },
+
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué animal habló con Eva en el jardín?",
+    "opciones": ["Serpiente", "Perro", "Pájaro"],
+    "respuesta": "Serpiente"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llamaban los primeros hijos de Adán y Eva?",
+    "opciones": ["Caín y Abel", "Jacob y Esaú", "David y Salomón"],
+    "respuesta": "Caín y Abel"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué hizo Dios con el mar Rojo para que los israelitas cruzaran?",
+    "opciones": ["Lo secó", "Lo dividió", "Lo congeló"],
+    "respuesta": "Lo dividió"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué profeta fue lanzado al foso de los leones?",
+    "opciones": ["Elías", "Daniel", "Jonás"],
+    "respuesta": "Daniel"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llamaba el apóstol que negó a Jesús tres veces?",
+    "opciones": ["Pedro", "Juan", "Judas"],
+    "respuesta": "Pedro"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántos libros tiene el Nuevo Testamento?",
+    "opciones": ["27", "39", "66"],
+    "respuesta": "27"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué convirtió Jesús en vino?",
+    "opciones": ["Leche", "Agua", "Jugo"],
+    "respuesta": "Agua"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue el padre de Juan el Bautista?",
+    "opciones": ["Zacarías", "José", "Herodes"],
+    "respuesta": "Zacarías"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Dónde vivía Moisés cuando Dios lo llamó?",
+    "opciones": ["Egipto", "Madian", "Jerusalén"],
+    "respuesta": "Madian"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué libro de la Biblia viene después de Génesis?",
+    "opciones": ["Levítico", "Éxodo", "Números"],
+    "respuesta": "Éxodo"
+  }
+
+  ,
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué instrumento tocaba David?",
+    "opciones": ["Arpa", "Trompeta", "Flauta"],
+    "respuesta": "Arpa"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue el hombre más sabio según la Biblia?",
+    "opciones": ["Moisés", "Salomón", "Isaías"],
+    "respuesta": "Salomón"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué multiplicó Jesús para alimentar a la multitud?",
+    "opciones": ["Pan y peces", "Vino y agua", "Frutas y pan"],
+    "respuesta": "Pan y peces"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue la madre de Jesús?",
+    "opciones": ["María", "Eva", "Sara"],
+    "respuesta": "María"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué discípulo caminó sobre el agua con Jesús?",
+    "opciones": ["Pedro", "Juan", "Tomás"],
+    "respuesta": "Pedro"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué construyeron los hombres en Babel?",
+    "opciones": ["Un templo", "Una torre", "Un barco"],
+    "respuesta": "Una torre"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién traicionó a Jesús?",
+    "opciones": ["Pedro", "Judas", "Tomás"],
+    "respuesta": "Judas"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llamaba el hermano de Moisés?",
+    "opciones": ["Aarón", "Jacob", "José"],
+    "respuesta": "Aarón"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué animal usó Jesús para entrar en Jerusalén?",
+    "opciones": ["Caballo", "Camello", "Asno"],
+    "respuesta": "Asno"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién escribió muchos salmos?",
+    "opciones": ["David", "Isaías", "Moisés"],
+    "respuesta": "David"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué día resucitó Jesús?",
+    "opciones": ["Domingo", "Sábado", "Lunes"],
+    "respuesta": "Domingo"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llama el primer libro de la Biblia?",
+    "opciones": ["Éxodo", "Génesis", "Salmos"],
+    "respuesta": "Génesis"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién interpretaba los sueños del faraón en Egipto?",
+    "opciones": ["José", "David", "Samuel"],
+    "respuesta": "José"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué árbol estaba en medio del Edén?",
+    "opciones": ["De higos", "De la vida", "Del conocimiento del bien y del mal"],
+    "respuesta": "Del conocimiento del bien y del mal"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién mató a su hermano por celos?",
+    "opciones": ["Caín", "Abel", "Jacob"],
+    "respuesta": "Caín"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llamaban los padres de Jesús?",
+    "opciones": ["José y María", "Abraham y Sara", "Zacarías y Elisabet"],
+    "respuesta": "José y María"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué hizo Jesús en el mar cuando hubo una tormenta?",
+    "opciones": ["Corrió", "Dormía", "Calmó la tormenta"],
+    "respuesta": "Calmó la tormenta"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué convirtió Dios en sangre en Egipto?",
+    "opciones": ["El agua", "El vino", "El aceite"],
+    "respuesta": "El agua"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue vendido por sus hermanos?",
+    "opciones": ["David", "José", "Jacob"],
+    "respuesta": "José"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué hizo Jesús con Lázaro?",
+    "opciones": ["Le dio de comer", "Le resucitó", "Le bautizó"],
+    "respuesta": "Le resucitó"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue bautizado en el río Jordán?",
+    "opciones": ["Pedro", "Pablo", "Jesús"],
+    "respuesta": "Jesús"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién subió al cielo en un carro de fuego?",
+    "opciones": ["Elías", "Moisés", "Daniel"],
+    "respuesta": "Elías"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué pasó con Sodoma y Gomorra?",
+    "opciones": ["Fueron bendecidas", "Fueron destruidas", "Fueron salvadas"],
+    "respuesta": "Fueron destruidas"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién fue la esposa de Abraham?",
+    "opciones": ["Eva", "Sara", "Raquel"],
+    "respuesta": "Sara"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué profeta fue alimentado por cuervos?",
+    "opciones": ["Elías", "Jonás", "Oseas"],
+    "respuesta": "Elías"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién escribió el Apocalipsis?",
+    "opciones": ["Juan", "Pedro", "Pablo"],
+    "respuesta": "Juan"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué le dio Dios a Moisés en el monte Sinaí?",
+    "opciones": ["Un bastón", "Las tablas de la ley", "Un arca"],
+    "respuesta": "Las tablas de la ley"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quién pescó una moneda en la boca de un pez?",
+    "opciones": ["Pedro", "Pablo", "Mateo"],
+    "respuesta": "Pedro"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué cayó del cielo para alimentar a los israelitas?",
+    "opciones": ["Pan", "Maná", "Vino"],
+    "respuesta": "Maná"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántos días estuvo Jesús en el desierto?",
+    "opciones": ["20", "40", "10"],
+    "respuesta": "40"
+  },
+
+    {
+    "pregunta": "¿Qué rey escribió muchos de los Salmos?",
+    "opciones": ["Salomón", "David", "Saúl"],
+    "respuesta": "David",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién fue el profeta que desafió a los profetas de Baal?",
+    "opciones": ["Isaías", "Elías", "Jeremías"],
+    "respuesta": "Elías",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cómo se llamaba el padre de Juan el Bautista?",
+    "opciones": ["Zacarías", "José", "Simón"],
+    "respuesta": "Zacarías",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuántos días estuvo Jesús en el desierto?",
+    "opciones": ["30", "40", "50"],
+    "respuesta": "40",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué apóstol negó a Jesús tres veces?",
+    "opciones": ["Pedro", "Juan", "Tomás"],
+    "respuesta": "Pedro",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Dónde nació Jesús?",
+    "opciones": ["Jerusalén", "Nazaret", "Belén"],
+    "respuesta": "Belén",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuál fue el primer milagro de Jesús?",
+    "opciones": ["Sanar a un ciego", "Caminar sobre el agua", "Convertir agua en vino"],
+    "respuesta": "Convertir agua en vino",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué discípulo era recaudador de impuestos?",
+    "opciones": ["Mateo", "Felipe", "Santiago"],
+    "respuesta": "Mateo",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cómo se llamaban los primeros hijos de Adán y Eva?",
+    "opciones": ["Jacob y Esaú", "Caín y Abel", "Isaac y Ismael"],
+    "respuesta": "Caín y Abel",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué instrumento tocaba David?",
+    "opciones": ["Arpa", "Flauta", "Tambor"],
+    "respuesta": "Arpa",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué animal habló en la historia de Balaam?",
+    "opciones": ["Perro", "Burro", "Caballo"],
+    "respuesta": "Burro",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué profeta fue llevado al cielo en un torbellino?",
+    "opciones": ["Eliseo", "Moisés", "Elías"],
+    "respuesta": "Elías",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué parte del cuerpo perdió Sansón cuando fue capturado?",
+    "opciones": ["Cabello", "Ojos", "Manos"],
+    "respuesta": "Ojos",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién ayudó a Jesús a cargar la cruz?",
+    "opciones": ["Pedro", "Simón de Cirene", "Juan"],
+    "respuesta": "Simón de Cirene",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué apóstol fue llamado 'el gemelo'?",
+    "opciones": ["Tomás", "Felipe", "Bartolomé"],
+    "respuesta": "Tomás",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuántas personas fueron salvadas en el arca de Noé?",
+    "opciones": ["4", "8", "10"],
+    "respuesta": "8",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién escribió el libro de Apocalipsis?",
+    "opciones": ["Pablo", "Pedro", "Juan"],
+    "respuesta": "Juan",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién fue arrojado al foso de los leones?",
+    "opciones": ["Daniel", "David", "Samuel"],
+    "respuesta": "Daniel",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Dónde recibió Moisés los Diez Mandamientos?",
+    "opciones": ["Monte Carmelo", "Monte Sinaí", "Monte Tabor"],
+    "respuesta": "Monte Sinaí",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué hizo Jesús en el templo con los cambistas?",
+    "opciones": ["Los bendijo", "Los expulsó", "Los ignoró"],
+    "respuesta": "Los expulsó",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué nombre tomó Saulo después de convertirse?",
+    "opciones": ["Pedro", "Esteban", "Pablo"],
+    "respuesta": "Pablo",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuántos días estuvo Lázaro muerto antes de resucitar?",
+    "opciones": ["2", "3", "4"],
+    "respuesta": "4",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué imperio gobernaba durante el nacimiento de Jesús?",
+    "opciones": ["Griego", "Egipcio", "Romano"],
+    "respuesta": "Romano",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué mujer del Antiguo Testamento se convirtió en sal?",
+    "opciones": ["Eva", "Raquel", "La esposa de Lot"],
+    "respuesta": "La esposa de Lot",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuántas plagas envió Dios sobre Egipto?",
+    "opciones": ["7", "10", "12"],
+    "respuesta": "10",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuál es el último libro del Antiguo Testamento?",
+    "opciones": ["Isaías", "Malaquías", "Zacarías"],
+    "respuesta": "Malaquías",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué profeta fue tragado por un pez grande?",
+    "opciones": ["Jonás", "Elías", "Oseas"],
+    "respuesta": "Jonás",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué ángel anunció a María que sería madre?",
+    "opciones": ["Gabriel", "Miguel", "Rafael"],
+    "respuesta": "Gabriel",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué discípulo caminó sobre el agua con Jesús?",
+    "opciones": ["Pedro", "Santiago", "Juan"],
+    "respuesta": "Pedro",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué mujer del Nuevo Testamento fue sanada de flujo de sangre?",
+    "opciones": ["María Magdalena", "Una mujer sin nombre", "Marta"],
+    "respuesta": "Una mujer sin nombre",
+    "nivel": "intermedio"
+},
+
+  {
+    "pregunta": "¿Qué rey pidió sabiduría a Dios en lugar de riquezas?",
+    "opciones": ["David", "Salomón", "Saúl"],
+    "respuesta": "Salomón",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué discípulo era conocido como el médico amado?",
+    "opciones": ["Lucas", "Mateo", "Tomás"],
+    "respuesta": "Lucas",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién escribió la mayoría de las cartas del Nuevo Testamento?",
+    "opciones": ["Pedro", "Pablo", "Juan"],
+    "respuesta": "Pablo",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuál era el oficio de José, padre terrenal de Jesús?",
+    "opciones": ["Carpintero", "Pastor", "Pescador"],
+    "respuesta": "Carpintero",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué mujer fue madre de Samuel?",
+    "opciones": ["Sara", "Rebeca", "Ana"],
+    "respuesta": "Ana",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cómo se llamaba el gigante que David derrotó?",
+    "opciones": ["Goliat", "Nabucodonosor", "Aman"],
+    "respuesta": "Goliat",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuántos libros tiene el Nuevo Testamento?",
+    "opciones": ["27", "39", "66"],
+    "respuesta": "27",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién fue la primera persona en ver a Jesús resucitado?",
+    "opciones": ["Pedro", "María Magdalena", "Juan"],
+    "respuesta": "María Magdalena",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué hizo Dios al séptimo día de la creación?",
+    "opciones": ["Creó al hombre", "Descansó", "Separó las aguas"],
+    "respuesta": "Descansó",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién fue vendido por sus hermanos por 20 piezas de plata?",
+    "opciones": ["José", "Moisés", "Jacob"],
+    "respuesta": "José",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué ciudad fue destruida junto con Sodoma?",
+    "opciones": ["Jericó", "Gomorra", "Betel"],
+    "respuesta": "Gomorra",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué apóstol fue conocido como el 'apóstol del amor'?",
+    "opciones": ["Pablo", "Pedro", "Juan"],
+    "respuesta": "Juan",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Quién bautizó a Jesús?",
+    "opciones": ["Juan el Bautista", "Pedro", "Zacarías"],
+    "respuesta": "Juan el Bautista",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuál era el idioma original del Antiguo Testamento?",
+    "opciones": ["Latín", "Hebreo", "Griego"],
+    "respuesta": "Hebreo",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuál era el nombre del hermano de Moisés?",
+    "opciones": ["Josué", "Aarón", "Leví"],
+    "respuesta": "Aarón",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿En qué ciudad vivía Abraham cuando fue llamado por Dios?",
+    "opciones": ["Ur", "Canaán", "Babilonia"],
+    "respuesta": "Ur",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué evento dividió el Mar Rojo?",
+    "opciones": ["La vara de Moisés", "El arca del pacto", "El viento fuerte"],
+    "respuesta": "La vara de Moisés",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué apóstol escribió el libro de Hebreos según la tradición?",
+    "opciones": ["Pablo", "Pedro", "Santiago"],
+    "respuesta": "Pablo",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Cuál fue el castigo de la torre de Babel?",
+    "opciones": ["Fuego del cielo", "División de lenguas", "Inundación"],
+    "respuesta": "División de lenguas",
+    "nivel": "intermedio"
+  },
+  {
+    "pregunta": "¿Qué símbolo se usó en el Arca de Noé como señal de pacto?",
+    "opciones": ["Una paloma", "El arco iris", "Una rama"],
+    "respuesta": "El arco iris",
+    "nivel": "intermedio"
+  },
+
+    {
+    "pregunta": "¿Quién fue el primer mártir cristiano mencionado en la Biblia?",
+    "opciones": ["Esteban", "Pedro", "Pablo", "Felipe"],
+    "respuesta": "Esteban",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál fue la advertencia que Jesús dio en Mateo 7:15?",
+    "opciones": ["Cuidado con los falsos profetas", "No robes", "Perdona siempre", "Ama a tu enemigo"],
+    "respuesta": "Cuidado con los falsos profetas",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Quién escribió el libro de Apocalipsis?",
+    "opciones": ["Juan", "Lucas", "Pedro", "Pablo"],
+    "respuesta": "Juan",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Dónde fue Pablo encarcelado cuando escribió varias cartas?",
+    "opciones": ["Roma", "Éfeso", "Corinto", "Tesalónica"],
+    "respuesta": "Roma",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál fue la señal que pidió Gedeón a Dios?",
+    "opciones": ["Rocío en el vellón", "Un arco iris", "Una voz del cielo", "Una columna de fuego"],
+    "respuesta": "Rocío en el vellón",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué rey de Israel fue castigado con lepra?",
+    "opciones": ["Uzías", "Saúl", "Roboam", "Amasías"],
+    "respuesta": "Uzías",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué profeta fue llamado desde el vientre de su madre?",
+    "opciones": ["Jeremías", "Isaías", "Samuel", "Ezequiel"],
+    "respuesta": "Jeremías",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué apóstol fue conocido como el 'discípulo amado'?",
+    "opciones": ["Juan", "Pedro", "Santiago", "Andrés"],
+    "respuesta": "Juan",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo se llamaban los padres de Juan el Bautista?",
+    "opciones": ["Zacarías y Elisabet", "José y María", "Anás y Safira", "Elcana y Ana"],
+    "respuesta": "Zacarías y Elisabet",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué mujer rompió un frasco de perfume sobre Jesús?",
+    "opciones": ["María de Betania", "Marta", "María Magdalena", "La Samaritana"],
+    "respuesta": "María de Betania",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Quién negó conocer a Jesús tres veces antes de que cantara el gallo?",
+    "opciones": ["Pedro", "Judas", "Tomás", "Andrés"],
+    "respuesta": "Pedro",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué apóstol fue martirizado boca abajo en una cruz?",
+    "opciones": ["Pedro", "Juan", "Santiago", "Pablo"],
+    "respuesta": "Pedro",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué libro de la Biblia no menciona el nombre de Dios?",
+    "opciones": ["Ester", "Rut", "Cantares", "Eclesiastés"],
+    "respuesta": "Ester",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál es el último libro del Antiguo Testamento?",
+    "opciones": ["Malaquías", "Zacarías", "Ageo", "Daniel"],
+    "respuesta": "Malaquías",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué profeta fue llevado al cielo en un torbellino?",
+    "opciones": ["Elías", "Eliseo", "Ezequiel", "Daniel"],
+    "respuesta": "Elías",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué evangelio contiene el Sermón del Monte?",
+    "opciones": ["Mateo", "Marcos", "Lucas", "Juan"],
+    "respuesta": "Mateo",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué es el 'Shema' en la tradición judía?",
+    "opciones": ["Una oración central", "Un ritual de purificación", "Una profecía", "Un libro sagrado"],
+    "respuesta": "Una oración central",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuántas veces cayó Jesús según la tradición del Vía Crucis?",
+    "opciones": ["3", "7", "1", "5"],
+    "respuesta": "3",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál fue el castigo de Ananías y Safira por mentir?",
+    "opciones": ["Murieron inmediatamente", "Fueron expulsados", "Fueron azotados", "Perdieron sus bienes"],
+    "respuesta": "Murieron inmediatamente",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿A quién se le apareció Jesús en el camino a Damasco?",
+    "opciones": ["Saulo", "Felipe", "Pedro", "Simón"],
+    "respuesta": "Saulo",
+    "nivel": "dificil"
+  },
+
+  {
+    "pregunta": "¿Quién interpretó los sueños del faraón en Egipto?",
+    "opciones": ["José", "Moisés", "Daniel", "Aarón"],
+    "respuesta": "José",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Quién escribió la mayoría de los Salmos?",
+    "opciones": ["David", "Salomón", "Asaf", "Moisés"],
+    "respuesta": "David",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál era la profesión de Nehemías?",
+    "opciones": ["Copero del rey", "Profeta", "Carpintero", "Sacerdote"],
+    "respuesta": "Copero del rey",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué profeta desafió a los profetas de Baal en el monte Carmelo?",
+    "opciones": ["Elías", "Eliseo", "Isaías", "Oseas"],
+    "respuesta": "Elías",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué profeta fue lanzado al foso de los leones?",
+    "opciones": ["Daniel", "Jeremías", "Ezequiel", "Habacuc"],
+    "respuesta": "Daniel",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuántas plagas envió Dios sobre Egipto?",
+    "opciones": ["10", "7", "12", "5"],
+    "respuesta": "10",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué rey escribió el libro de Eclesiastés?",
+    "opciones": ["Salomón", "David", "Rehoboam", "Josías"],
+    "respuesta": "Salomón",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué mujer fue resucitada por Pedro en Joppe?",
+    "opciones": ["Tabita", "Lidia", "Priscila", "Sara"],
+    "respuesta": "Tabita",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué discípulo fue conocido por su incredulidad?",
+    "opciones": ["Tomás", "Pedro", "Juan", "Santiago"],
+    "respuesta": "Tomás",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Dónde ocurrió el primer milagro de Jesús?",
+    "opciones": ["Caná", "Jerusalén", "Nazaret", "Betania"],
+    "respuesta": "Caná",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Quién ayudó a cargar la cruz de Jesús?",
+    "opciones": ["Simón de Cirene", "José de Arimatea", "Juan", "Pedro"],
+    "respuesta": "Simón de Cirene",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué hizo Jesús justo antes de resucitar a Lázaro?",
+    "opciones": ["Lloró", "Oró", "Ayunó", "Cantó"],
+    "respuesta": "Lloró",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál es el mandamiento más importante según Jesús?",
+    "opciones": ["Amarás al Señor tu Dios", "No matarás", "No robarás", "Honra a tu padre y madre"],
+    "respuesta": "Amarás al Señor tu Dios",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué hizo Jesús durante 40 días en el desierto?",
+    "opciones": ["Ayunó", "Predicó", "Escribió", "Construyó"],
+    "respuesta": "Ayunó",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál fue el castigo de Caín por matar a Abel?",
+    "opciones": ["Ser errante en la tierra", "Muerte inmediata", "Enfermedad", "Pérdida de habla"],
+    "respuesta": "Ser errante en la tierra",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué discípulo fue llamado cuando estaba debajo de una higuera?",
+    "opciones": ["Natanael", "Felipe", "Simón", "Bartolomé"],
+    "respuesta": "Natanael",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿A qué ciudad fue enviado Jonás por Dios?",
+    "opciones": ["Nínive", "Tarsis", "Jerusalén", "Damasco"],
+    "respuesta": "Nínive",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué animal habló en el Antiguo Testamento?",
+    "opciones": ["Una burra", "Un león", "Una serpiente", "Un cuervo"],
+    "respuesta": "Una burra",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué profeta vio un valle lleno de huesos secos?",
+    "opciones": ["Ezequiel", "Jeremías", "Isaías", "Amós"],
+    "respuesta": "Ezequiel",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué rey vio la escritura en la pared?",
+    "opciones": ["Belsasar", "Nabucodonosor", "Herodes", "Ahab"],
+    "respuesta": "Belsasar",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué libro del Nuevo Testamento narra el nacimiento de la Iglesia?",
+    "opciones": ["Hechos", "Lucas", "Juan", "Romanos"],
+    "respuesta": "Hechos",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Quién fue apedreado por defender a Jesús ante el Sanedrín?",
+    "opciones": ["Esteban", "Jacobo", "Felipe", "Bernabé"],
+    "respuesta": "Esteban",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuántos días estuvo Lázaro muerto antes de ser resucitado?",
+    "opciones": ["4", "3", "2", "1"],
+    "respuesta": "4",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué apóstol tuvo una visión de un lienzo con animales?",
+    "opciones": ["Pedro", "Juan", "Pablo", "Tomás"],
+    "respuesta": "Pedro",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál es el fruto del Espíritu mencionado en Gálatas 5:22?",
+    "opciones": ["Amor", "Fe", "Templanza", "Todas las anteriores"],
+    "respuesta": "Todas las anteriores",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué nombre tenía Abraham antes de que Dios se lo cambiara?",
+    "opciones": ["Abram", "Abel", "Adán", "Arán"],
+    "respuesta": "Abram",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué mujer es conocida por ser madre de Samuel?",
+    "opciones": ["Ana", "Sara", "Raquel", "Débora"],
+    "respuesta": "Ana",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Cuál fue el primer milagro de Eliseo?",
+    "opciones": ["Separar las aguas del Jordán", "Curar lepra", "Multiplicar aceite", "Resucitar un niño"],
+    "respuesta": "Separar las aguas del Jordán",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Quién era el sumo sacerdote cuando Jesús fue juzgado?",
+    "opciones": ["Caifás", "Anás", "Zacarías", "Leví"],
+    "respuesta": "Caifás",
+    "nivel": "dificil"
+  },
+  {
+    "pregunta": "¿Qué discípulo fue un recaudador de impuestos?",
+    "opciones": ["Mateo", "Lucas", "Bartolomé", "Andrés"],
+    "respuesta": "Mateo",
+    "nivel": "dificil"
+  }
+
+
+]

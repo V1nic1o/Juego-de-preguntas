@@ -1,0 +1,106 @@
+/* Reset general */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Poppins', 'Helvetica Neue', sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f9fafb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Contenedor general */
+.contenedor {
+  width: 100%;
+  max-width: 1100px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Título */
+h1 {
+  font-size: 2.2rem;
+  color: #1f2937;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* Grid de tarjetas */
+.tarjetas-dificultad {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Tarjeta individual con estilo glassmorphism */
+.tarjeta {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.25);
+  padding: 30px 24px;
+  border-radius: 24px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.tarjeta:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+  background-color: rgba(241, 245, 255, 0.3);
+}
+
+/* Tarjeta seleccionada */
+.tarjeta.seleccionada {
+  border-color: #3b82f6;
+  background-color: #e0edff;
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.3);
+}
+
+/* Título dentro de la tarjeta */
+.tarjeta h2 {
+  margin: 0 0 10px;
+  color: #1d4ed8;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Descripción dentro de la tarjeta */
+.tarjeta p {
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  max-width: 90%;
+}
+
+/* Botón iniciar juego */
+#iniciarJuego {
+  padding: 14px 36px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(to bottom, #3b82f6, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+#iniciarJuego:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(59, 130, 246, 0.35);
+}
+
+#iniciarJuego:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+  box-shadow: none;
+}

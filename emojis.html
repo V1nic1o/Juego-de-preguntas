@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Seleccionar avatar</title>
+  <link rel="stylesheet" href="css/emojis.css" />
+</head>
+<body>
+  <div class="contenedor">
+    <h1>🎭 Selecciona un avatar por jugador</h1>
+    <div id="emojis-container"></div>
+    <button id="continuarBtn" onclick="continuar()" disabled>Continuar</button>
+  </div>
+
+  <script>
+    const emojisDisponibles = ["🚗", "🚙", "🟢", "🟨", "🟧", "🟪", "🛵", "🐢"];
+    const jugadores = JSON.parse(localStorage.getItem("jugadoresTemp")) || [];
+    const seleccionados = new Array(jugadores.length).fill(null);
+
+    const container = document.getElementById("emojis-container");
+
+    jugadores.forEach((_, index) => {
+      const carta = document.createElement("div");
+      carta.classList.add("carta-jugador");
+
+      const titulo = document.createElement("h3");
+      titulo.innerHTML = `👤 Jugador ${index + 1}`;
+      carta.appendChild(titulo);
+
+      const emojiGrid = document.createElement("div");
+      emojiGrid.classList.add("emoji-grid");
+
+      emojisDisponibles.forEach((emoji) => {
+        const btn = document.createElement("button");
+        btn.classList.add("emoji-btn");
+        btn.textContent = emoji;
+        btn.onclick = () => seleccionarEmoji(index, emoji, btn, emojiGrid);
+        emojiGrid.appendChild(btn);
+      });
+
+      carta.appendChild(emojiGrid);
+      container.appendChild(carta);
+    });
+
+    function seleccionarEmoji(jugadorIndex, emoji, boton, contenedor) {
+      const botones = contenedor.querySelectorAll(".emoji-btn");
+      botones.forEach(b => b.classList.remove("seleccionado"));
+      boton.classList.add("seleccionado");
+
+      seleccionados[jugadorIndex] = {
+        nombre: `Jugador ${jugadorIndex + 1}`,
+        emoji,
+        posicion: 0,
+        aciertos: 0,
+        fallos: 0
+      };
+
+      const todosListos = seleccionados.every(j => j !== null);
+      document.getElementById("continuarBtn").disabled = !todosListos;
+    }
+
+    function continuar() {
+      localStorage.setItem("jugadores", JSON.stringify(seleccionados));
+      window.location.href = "dificultad.html";
+    }
+  </script>
+</body>
+</html>

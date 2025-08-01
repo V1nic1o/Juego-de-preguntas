@@ -1,0 +1,68 @@
+/* Reset general */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Poppins', 'Helvetica Neue', sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Contenedor de la pantalla */
+.pantalla {
+  text-align: center;
+  max-width: 1100px;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Título principal */
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 2.5rem;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+/* Contenedor de cartas */
+.cartas-jugadores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+/* Carta individual */
+.carta {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  width: 160px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 2px solid transparent;
+}
+
+.carta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+  background-color: #f1f5ff;
+}
+
+/* Emoji o ícono */
+.carta span {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* Texto descriptivo */
+.carta p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
