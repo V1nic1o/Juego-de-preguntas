@@ -1,911 +1,645 @@
 [
   {
     "nivel": "facil",
-    "pregunta": "¿Quién fue tragado por un gran pez?",
-    "opciones": ["Moisés", "Jonás", "Pedro"],
-    "respuesta": "Jonás"
+    "pregunta": "¿Lugar y fecha de nacimiento de San Juan Bautista de La Salle?",
+    "opciones": ["Reims, Francia, el 30 de abril de 1651", "París, Francia, el 1 de mayo de 1650", "Lyon, Francia, el 29 de abril de 1652"],
+    "respuesta": "Reims, Francia, el 30 de abril de 1651"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Cuántos mandamientos dio Dios a Moisés?",
-    "opciones": ["5", "10", "12"],
-    "respuesta": "10"
+    "pregunta": "¿Quiénes fueron los padres de San Juan Bautista de La Salle?",
+    "opciones": ["Luis de La Salle y Nicolasa Möet", "Juan de La Salle y María Moret", "Carlos de La Salle y Ana Louise"],
+    "respuesta": "Luis de La Salle y Nicolasa Möet"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Dónde nació Jesús?",
-    "opciones": ["Jerusalén", "Belén", "Nazaret"],
-    "respuesta": "Belén"
+    "pregunta": "¿Dónde hizo sus primeros estudios y a qué edad?",
+    "opciones": ["En el Colegio Bon Enfants a los 9 años", "En la Universidad de París a los 12 años", "En la Abadía de Saint-Denis a los 10 años"],
+    "respuesta": "En el Colegio Bon Enfants a los 9 años"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Quién construyó el arca?",
-    "opciones": ["Moisés", "David", "Noé"],
-    "respuesta": "Noé"
+    "pregunta": "¿Qué títulos obtuvo San Juan Bautista de La Salle?",
+    "opciones": ["Maestro en Arte y Doctor en Teología", "Licenciado en Derecho y Doctor en Filosofía", "Ingeniero y Doctor en Letras"],
+    "respuesta": "Maestro en Arte y Doctor en Teología"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Quién fue el primer hombre?",
-    "opciones": ["Adán", "Abraham", "Moisés"],
-    "respuesta": "Adán"
+    "pregunta": "¿Qué día recibió la tonsura clerical y en qué consistía?",
+    "opciones": [
+      "El 11 de marzo de 1662, corte ritual de cabello en la coronilla",
+      "El 25 de diciembre de 1660, oración especial durante la misa",
+      "El 15 de agosto de 1663, unción de manos para el sacerdocio"
+    ],
+    "respuesta": "El 11 de marzo de 1662, corte ritual de cabello en la coronilla"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Cómo se llamaba la esposa de Adán?",
-    "opciones": ["Sara", "Eva", "María"],
-    "respuesta": "Eva"
+    "pregunta": "¿Dónde cursó sus estudios superiores?",
+    "opciones": ["En San Sulpicio y la Universidad de la Sorbona", "En la Universidad de Lyon y en el Colegio Jesuita", "En la Universidad de Reims y el Seminario de Marsella"],
+    "respuesta": "En San Sulpicio y la Universidad de la Sorbona"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Cuántos días tardó Dios en crear el mundo?",
-    "opciones": ["3", "6", "7"],
-    "respuesta": "6"
+    "pregunta": "¿Cuándo recibió las órdenes superiores?",
+    "opciones": ["El 17 de marzo de 1668", "El 2 de febrero de 1670", "El 5 de abril de 1665"],
+    "respuesta": "El 17 de marzo de 1668"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Qué día descansó Dios?",
-    "opciones": ["Sexto", "Séptimo", "Octavo"],
-    "respuesta": "Séptimo"
+    "pregunta": "¿Quiénes fueron los directores espirituales de La Salle?",
+    "opciones": ["Beato Nicolás Roland y Nicolás Barré", "San Ignacio de Loyola y Tomás de Kempis", "San Agustín y Fray Luis de León"],
+    "respuesta": "Beato Nicolás Roland y Nicolás Barré"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Qué hizo Eva que no debía?",
-    "opciones": ["Comió del fruto prohibido", "Cazó un animal", "Construyó una casa"],
-    "respuesta": "Comió del fruto prohibido"
+    "pregunta": "¿Cuándo murieron los padres de La Salle?",
+    "opciones": ["Madre en 1671, padre en 1672", "Ambos en 1670", "Padre en 1673, madre en 1674"],
+    "respuesta": "Madre en 1671, padre en 1672"
   },
   {
     "nivel": "facil",
-    "pregunta": "¿Quién venció al gigante Goliat?",
-    "opciones": ["Saúl", "Samuel", "David"],
-    "respuesta": "David"
-  },
-
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué animal habló con Eva en el jardín?",
-    "opciones": ["Serpiente", "Perro", "Pájaro"],
-    "respuesta": "Serpiente"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cómo se llamaban los primeros hijos de Adán y Eva?",
-    "opciones": ["Caín y Abel", "Jacob y Esaú", "David y Salomón"],
-    "respuesta": "Caín y Abel"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué hizo Dios con el mar Rojo para que los israelitas cruzaran?",
-    "opciones": ["Lo secó", "Lo dividió", "Lo congeló"],
-    "respuesta": "Lo dividió"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué profeta fue lanzado al foso de los leones?",
-    "opciones": ["Elías", "Daniel", "Jonás"],
-    "respuesta": "Daniel"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cómo se llamaba el apóstol que negó a Jesús tres veces?",
-    "opciones": ["Pedro", "Juan", "Judas"],
-    "respuesta": "Pedro"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cuántos libros tiene el Nuevo Testamento?",
-    "opciones": ["27", "39", "66"],
-    "respuesta": "27"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué convirtió Jesús en vino?",
-    "opciones": ["Leche", "Agua", "Jugo"],
-    "respuesta": "Agua"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién fue el padre de Juan el Bautista?",
-    "opciones": ["Zacarías", "José", "Herodes"],
-    "respuesta": "Zacarías"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Dónde vivía Moisés cuando Dios lo llamó?",
-    "opciones": ["Egipto", "Madian", "Jerusalén"],
-    "respuesta": "Madian"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué libro de la Biblia viene después de Génesis?",
-    "opciones": ["Levítico", "Éxodo", "Números"],
-    "respuesta": "Éxodo"
-  }
-
-  ,
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué instrumento tocaba David?",
-    "opciones": ["Arpa", "Trompeta", "Flauta"],
-    "respuesta": "Arpa"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién fue el hombre más sabio según la Biblia?",
-    "opciones": ["Moisés", "Salomón", "Isaías"],
-    "respuesta": "Salomón"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué multiplicó Jesús para alimentar a la multitud?",
-    "opciones": ["Pan y peces", "Vino y agua", "Frutas y pan"],
-    "respuesta": "Pan y peces"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién fue la madre de Jesús?",
-    "opciones": ["María", "Eva", "Sara"],
-    "respuesta": "María"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué discípulo caminó sobre el agua con Jesús?",
-    "opciones": ["Pedro", "Juan", "Tomás"],
-    "respuesta": "Pedro"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué construyeron los hombres en Babel?",
-    "opciones": ["Un templo", "Una torre", "Un barco"],
-    "respuesta": "Una torre"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién traicionó a Jesús?",
-    "opciones": ["Pedro", "Judas", "Tomás"],
-    "respuesta": "Judas"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cómo se llamaba el hermano de Moisés?",
-    "opciones": ["Aarón", "Jacob", "José"],
-    "respuesta": "Aarón"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué animal usó Jesús para entrar en Jerusalén?",
-    "opciones": ["Caballo", "Camello", "Asno"],
-    "respuesta": "Asno"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién escribió muchos salmos?",
-    "opciones": ["David", "Isaías", "Moisés"],
-    "respuesta": "David"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué día resucitó Jesús?",
-    "opciones": ["Domingo", "Sábado", "Lunes"],
-    "respuesta": "Domingo"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cómo se llama el primer libro de la Biblia?",
-    "opciones": ["Éxodo", "Génesis", "Salmos"],
-    "respuesta": "Génesis"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién interpretaba los sueños del faraón en Egipto?",
-    "opciones": ["José", "David", "Samuel"],
-    "respuesta": "José"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué árbol estaba en medio del Edén?",
-    "opciones": ["De higos", "De la vida", "Del conocimiento del bien y del mal"],
-    "respuesta": "Del conocimiento del bien y del mal"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién mató a su hermano por celos?",
-    "opciones": ["Caín", "Abel", "Jacob"],
-    "respuesta": "Caín"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cómo se llamaban los padres de Jesús?",
-    "opciones": ["José y María", "Abraham y Sara", "Zacarías y Elisabet"],
-    "respuesta": "José y María"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué hizo Jesús en el mar cuando hubo una tormenta?",
-    "opciones": ["Corrió", "Dormía", "Calmó la tormenta"],
-    "respuesta": "Calmó la tormenta"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué convirtió Dios en sangre en Egipto?",
-    "opciones": ["El agua", "El vino", "El aceite"],
-    "respuesta": "El agua"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién fue vendido por sus hermanos?",
-    "opciones": ["David", "José", "Jacob"],
-    "respuesta": "José"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué hizo Jesús con Lázaro?",
-    "opciones": ["Le dio de comer", "Le resucitó", "Le bautizó"],
-    "respuesta": "Le resucitó"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién fue bautizado en el río Jordán?",
-    "opciones": ["Pedro", "Pablo", "Jesús"],
-    "respuesta": "Jesús"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién subió al cielo en un carro de fuego?",
-    "opciones": ["Elías", "Moisés", "Daniel"],
-    "respuesta": "Elías"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué pasó con Sodoma y Gomorra?",
-    "opciones": ["Fueron bendecidas", "Fueron destruidas", "Fueron salvadas"],
-    "respuesta": "Fueron destruidas"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién fue la esposa de Abraham?",
-    "opciones": ["Eva", "Sara", "Raquel"],
-    "respuesta": "Sara"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué profeta fue alimentado por cuervos?",
-    "opciones": ["Elías", "Jonás", "Oseas"],
-    "respuesta": "Elías"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién escribió el Apocalipsis?",
-    "opciones": ["Juan", "Pedro", "Pablo"],
-    "respuesta": "Juan"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué le dio Dios a Moisés en el monte Sinaí?",
-    "opciones": ["Un bastón", "Las tablas de la ley", "Un arca"],
-    "respuesta": "Las tablas de la ley"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Quién pescó una moneda en la boca de un pez?",
-    "opciones": ["Pedro", "Pablo", "Mateo"],
-    "respuesta": "Pedro"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Qué cayó del cielo para alimentar a los israelitas?",
-    "opciones": ["Pan", "Maná", "Vino"],
-    "respuesta": "Maná"
-  },
-  {
-    "nivel": "facil",
-    "pregunta": "¿Cuántos días estuvo Jesús en el desierto?",
-    "opciones": ["20", "40", "10"],
-    "respuesta": "40"
+    "pregunta": "¿Qué hizo La Salle tras la muerte de sus padres?",
+    "opciones": [
+      "Regresó a casa a cuidar de sus hermanos",
+      "Viajó a Roma a continuar sus estudios",
+      "Ingresó en un monasterio en París"
+    ],
+    "respuesta": "Regresó a casa a cuidar de sus hermanos"
   },
 
     {
-    "pregunta": "¿Qué rey escribió muchos de los Salmos?",
-    "opciones": ["Salomón", "David", "Saúl"],
-    "respuesta": "David",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿En qué fecha fue ordenado sacerdote San Juan Bautista de La Salle?",
+    "opciones": ["9 de abril de 1678", "12 de marzo de 1679", "5 de mayo de 1677"],
+    "respuesta": "9 de abril de 1678"
   },
   {
-    "pregunta": "¿Quién fue el profeta que desafió a los profetas de Baal?",
-    "opciones": ["Isaías", "Elías", "Jeremías"],
-    "respuesta": "Elías",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Quién invitó a La Salle a trabajar en las escuelas?",
+    "opciones": ["Adrián Nyel", "Nicolás Barré", "Pedro Julián"],
+    "respuesta": "Adrián Nyel"
   },
   {
-    "pregunta": "¿Cómo se llamaba el padre de Juan el Bautista?",
-    "opciones": ["Zacarías", "José", "Simón"],
-    "respuesta": "Zacarías",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Cuál fue la gran obra de San Juan Bautista de La Salle?",
+    "opciones": [
+      "Formar maestros cristianos para la educación de los niños",
+      "Construir iglesias en toda Francia",
+      "Escribir libros de filosofía"
+    ],
+    "respuesta": "Formar maestros cristianos para la educación de los niños"
   },
   {
-    "pregunta": "¿Cuántos días estuvo Jesús en el desierto?",
-    "opciones": ["30", "40", "50"],
-    "respuesta": "40",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿En qué fecha fundó La Salle el Instituto de los Hermanos de las Escuelas Cristianas?",
+    "opciones": ["24 de junio de 1680", "15 de agosto de 1679", "3 de mayo de 1681"],
+    "respuesta": "24 de junio de 1680"
   },
   {
-    "pregunta": "¿Qué apóstol negó a Jesús tres veces?",
-    "opciones": ["Pedro", "Juan", "Tomás"],
-    "respuesta": "Pedro",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿En qué año abandonó su casa La Salle para vivir con los maestros?",
+    "opciones": ["1682", "1678", "1684"],
+    "respuesta": "1682"
   },
   {
-    "pregunta": "¿Dónde nació Jesús?",
-    "opciones": ["Jerusalén", "Nazaret", "Belén"],
-    "respuesta": "Belén",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Qué Hermanos se comprometieron con el voto heroico a mantener las escuelas?",
+    "opciones": [
+      "Hno. Nicolás Vuyart, Hno. Gabriel Drolin y La Salle",
+      "Hno. Bartolomé, Hno. Rafael y La Salle",
+      "Hno. Francisco, Hno. Andrés y La Salle"
+    ],
+    "respuesta": "Hno. Nicolás Vuyart, Hno. Gabriel Drolin y La Salle"
   },
   {
-    "pregunta": "¿Cuál fue el primer milagro de Jesús?",
-    "opciones": ["Sanar a un ciego", "Caminar sobre el agua", "Convertir agua en vino"],
-    "respuesta": "Convertir agua en vino",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Qué rey gobernaba Francia en tiempos de La Salle?",
+    "opciones": ["Luis XIV – El Rey Sol", "Carlos V – El Sabio", "Luis XIII – El Justo"],
+    "respuesta": "Luis XIV – El Rey Sol"
   },
   {
-    "pregunta": "¿Qué discípulo era recaudador de impuestos?",
-    "opciones": ["Mateo", "Felipe", "Santiago"],
-    "respuesta": "Mateo",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Cuál fue uno de los problemas que enfrentó La Salle en la fundación del Instituto?",
+    "opciones": [
+      "Desprenderse de sus riquezas",
+      "Rebelión militar en Reims",
+      "Prohibición del Papa"
+    ],
+    "respuesta": "Desprenderse de sus riquezas"
   },
   {
-    "pregunta": "¿Cómo se llamaban los primeros hijos de Adán y Eva?",
-    "opciones": ["Jacob y Esaú", "Caín y Abel", "Isaac y Ismael"],
-    "respuesta": "Caín y Abel",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Cuál es la advocación mariana patrona de los directores lasallistas?",
+    "opciones": [
+      "Nuestra Señora del Buen Consejo",
+      "Virgen de los Ángeles",
+      "Nuestra Señora del Rosario"
+    ],
+    "respuesta": "Nuestra Señora del Buen Consejo"
   },
   {
-    "pregunta": "¿Qué instrumento tocaba David?",
-    "opciones": ["Arpa", "Flauta", "Tambor"],
-    "respuesta": "Arpa",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué animal habló en la historia de Balaam?",
-    "opciones": ["Perro", "Burro", "Caballo"],
-    "respuesta": "Burro",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué profeta fue llevado al cielo en un torbellino?",
-    "opciones": ["Eliseo", "Moisés", "Elías"],
-    "respuesta": "Elías",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué parte del cuerpo perdió Sansón cuando fue capturado?",
-    "opciones": ["Cabello", "Ojos", "Manos"],
-    "respuesta": "Ojos",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién ayudó a Jesús a cargar la cruz?",
-    "opciones": ["Pedro", "Simón de Cirene", "Juan"],
-    "respuesta": "Simón de Cirene",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué apóstol fue llamado 'el gemelo'?",
-    "opciones": ["Tomás", "Felipe", "Bartolomé"],
-    "respuesta": "Tomás",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuántas personas fueron salvadas en el arca de Noé?",
-    "opciones": ["4", "8", "10"],
-    "respuesta": "8",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién escribió el libro de Apocalipsis?",
-    "opciones": ["Pablo", "Pedro", "Juan"],
-    "respuesta": "Juan",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién fue arrojado al foso de los leones?",
-    "opciones": ["Daniel", "David", "Samuel"],
-    "respuesta": "Daniel",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Dónde recibió Moisés los Diez Mandamientos?",
-    "opciones": ["Monte Carmelo", "Monte Sinaí", "Monte Tabor"],
-    "respuesta": "Monte Sinaí",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué hizo Jesús en el templo con los cambistas?",
-    "opciones": ["Los bendijo", "Los expulsó", "Los ignoró"],
-    "respuesta": "Los expulsó",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué nombre tomó Saulo después de convertirse?",
-    "opciones": ["Pedro", "Esteban", "Pablo"],
-    "respuesta": "Pablo",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuántos días estuvo Lázaro muerto antes de resucitar?",
-    "opciones": ["2", "3", "4"],
-    "respuesta": "4",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué imperio gobernaba durante el nacimiento de Jesús?",
-    "opciones": ["Griego", "Egipcio", "Romano"],
-    "respuesta": "Romano",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué mujer del Antiguo Testamento se convirtió en sal?",
-    "opciones": ["Eva", "Raquel", "La esposa de Lot"],
-    "respuesta": "La esposa de Lot",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuántas plagas envió Dios sobre Egipto?",
-    "opciones": ["7", "10", "12"],
-    "respuesta": "10",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuál es el último libro del Antiguo Testamento?",
-    "opciones": ["Isaías", "Malaquías", "Zacarías"],
-    "respuesta": "Malaquías",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué profeta fue tragado por un pez grande?",
-    "opciones": ["Jonás", "Elías", "Oseas"],
-    "respuesta": "Jonás",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué ángel anunció a María que sería madre?",
-    "opciones": ["Gabriel", "Miguel", "Rafael"],
-    "respuesta": "Gabriel",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué discípulo caminó sobre el agua con Jesús?",
-    "opciones": ["Pedro", "Santiago", "Juan"],
-    "respuesta": "Pedro",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué mujer del Nuevo Testamento fue sanada de flujo de sangre?",
-    "opciones": ["María Magdalena", "Una mujer sin nombre", "Marta"],
-    "respuesta": "Una mujer sin nombre",
-    "nivel": "intermedio"
-},
-
-  {
-    "pregunta": "¿Qué rey pidió sabiduría a Dios en lugar de riquezas?",
-    "opciones": ["David", "Salomón", "Saúl"],
-    "respuesta": "Salomón",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué discípulo era conocido como el médico amado?",
-    "opciones": ["Lucas", "Mateo", "Tomás"],
-    "respuesta": "Lucas",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién escribió la mayoría de las cartas del Nuevo Testamento?",
-    "opciones": ["Pedro", "Pablo", "Juan"],
-    "respuesta": "Pablo",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuál era el oficio de José, padre terrenal de Jesús?",
-    "opciones": ["Carpintero", "Pastor", "Pescador"],
-    "respuesta": "Carpintero",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué mujer fue madre de Samuel?",
-    "opciones": ["Sara", "Rebeca", "Ana"],
-    "respuesta": "Ana",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cómo se llamaba el gigante que David derrotó?",
-    "opciones": ["Goliat", "Nabucodonosor", "Aman"],
-    "respuesta": "Goliat",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuántos libros tiene el Nuevo Testamento?",
-    "opciones": ["27", "39", "66"],
-    "respuesta": "27",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién fue la primera persona en ver a Jesús resucitado?",
-    "opciones": ["Pedro", "María Magdalena", "Juan"],
-    "respuesta": "María Magdalena",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué hizo Dios al séptimo día de la creación?",
-    "opciones": ["Creó al hombre", "Descansó", "Separó las aguas"],
-    "respuesta": "Descansó",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién fue vendido por sus hermanos por 20 piezas de plata?",
-    "opciones": ["José", "Moisés", "Jacob"],
-    "respuesta": "José",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué ciudad fue destruida junto con Sodoma?",
-    "opciones": ["Jericó", "Gomorra", "Betel"],
-    "respuesta": "Gomorra",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué apóstol fue conocido como el 'apóstol del amor'?",
-    "opciones": ["Pablo", "Pedro", "Juan"],
-    "respuesta": "Juan",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Quién bautizó a Jesús?",
-    "opciones": ["Juan el Bautista", "Pedro", "Zacarías"],
-    "respuesta": "Juan el Bautista",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuál era el idioma original del Antiguo Testamento?",
-    "opciones": ["Latín", "Hebreo", "Griego"],
-    "respuesta": "Hebreo",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuál era el nombre del hermano de Moisés?",
-    "opciones": ["Josué", "Aarón", "Leví"],
-    "respuesta": "Aarón",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿En qué ciudad vivía Abraham cuando fue llamado por Dios?",
-    "opciones": ["Ur", "Canaán", "Babilonia"],
-    "respuesta": "Ur",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué evento dividió el Mar Rojo?",
-    "opciones": ["La vara de Moisés", "El arca del pacto", "El viento fuerte"],
-    "respuesta": "La vara de Moisés",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué apóstol escribió el libro de Hebreos según la tradición?",
-    "opciones": ["Pablo", "Pedro", "Santiago"],
-    "respuesta": "Pablo",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Cuál fue el castigo de la torre de Babel?",
-    "opciones": ["Fuego del cielo", "División de lenguas", "Inundación"],
-    "respuesta": "División de lenguas",
-    "nivel": "intermedio"
-  },
-  {
-    "pregunta": "¿Qué símbolo se usó en el Arca de Noé como señal de pacto?",
-    "opciones": ["Una paloma", "El arco iris", "Una rama"],
-    "respuesta": "El arco iris",
-    "nivel": "intermedio"
+    "nivel": "facil",
+    "pregunta": "¿Bajo qué advocación veneran los lasallistas a la Virgen María?",
+    "opciones": [
+      "Nuestra Señora de la Estrella",
+      "Nuestra Señora de Lourdes",
+      "Virgen de Fátima"
+    ],
+    "respuesta": "Nuestra Señora de la Estrella"
   },
 
     {
-    "pregunta": "¿Quién fue el primer mártir cristiano mencionado en la Biblia?",
-    "opciones": ["Esteban", "Pedro", "Pablo", "Felipe"],
-    "respuesta": "Esteban",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Quién es el patrono del Instituto de los Hermanos de las Escuelas Cristianas?",
+    "opciones": ["San José", "San Pedro", "San Juan Evangelista"],
+    "respuesta": "San José"
   },
   {
-    "pregunta": "¿Cuál fue la advertencia que Jesús dio en Mateo 7:15?",
-    "opciones": ["Cuidado con los falsos profetas", "No robes", "Perdona siempre", "Ama a tu enemigo"],
-    "respuesta": "Cuidado con los falsos profetas",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Qué día celebran los Lasallistas a Nuestra Señora de la Estrella?",
+    "opciones": ["8 de mayo", "25 de marzo", "12 de diciembre"],
+    "respuesta": "8 de mayo"
   },
   {
-    "pregunta": "¿Quién escribió el libro de Apocalipsis?",
-    "opciones": ["Juan", "Lucas", "Pedro", "Pablo"],
-    "respuesta": "Juan",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cómo llegó la advocación de Nuestra Señora de la Estrella al Instituto?",
+    "opciones": [
+      "Por la incorporación de los Hermanos de la Misericordia en 1938",
+      "Fue una aparición en Reims",
+      "Fue un mandato papal en el siglo XIX"
+    ],
+    "respuesta": "Por la incorporación de los Hermanos de la Misericordia en 1938"
   },
   {
-    "pregunta": "¿Dónde fue Pablo encarcelado cuando escribió varias cartas?",
-    "opciones": ["Roma", "Éfeso", "Corinto", "Tesalónica"],
-    "respuesta": "Roma",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál fue la primera escuela fundada en Reims por La Salle?",
+    "opciones": ["La Parroquia de San Mauricio", "Escuela de Notre Dame", "Escuela San Nicolás"],
+    "respuesta": "La Parroquia de San Mauricio"
   },
   {
-    "pregunta": "¿Cuál fue la señal que pidió Gedeón a Dios?",
-    "opciones": ["Rocío en el vellón", "Un arco iris", "Una voz del cielo", "Una columna de fuego"],
-    "respuesta": "Rocío en el vellón",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Qué es el voto heroico?",
+    "opciones": [
+      "Compromiso de no dejar la obra aunque sea necesario vivir de limosna",
+      "Promesa de celibato perpetuo",
+      "Juramento de pobreza absoluta"
+    ],
+    "respuesta": "Compromiso de no dejar la obra aunque sea necesario vivir de limosna"
   },
   {
-    "pregunta": "¿Qué rey de Israel fue castigado con lepra?",
-    "opciones": ["Uzías", "Saúl", "Roboam", "Amasías"],
-    "respuesta": "Uzías",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿En qué fecha pronunció La Salle su voto heroico?",
+    "opciones": ["21 de noviembre de 1691", "15 de abril de 1689", "30 de agosto de 1690"],
+    "respuesta": "21 de noviembre de 1691"
   },
   {
-    "pregunta": "¿Qué profeta fue llamado desde el vientre de su madre?",
-    "opciones": ["Jeremías", "Isaías", "Samuel", "Ezequiel"],
-    "respuesta": "Jeremías",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál de los siguientes es un escrito de La Salle para maestros y alumnos?",
+    "opciones": [
+      "Regla de urbanidad y cortesía cristiana",
+      "Tratado de matemáticas modernas",
+      "Manual de historia universal"
+    ],
+    "respuesta": "Regla de urbanidad y cortesía cristiana"
   },
   {
-    "pregunta": "¿Qué apóstol fue conocido como el 'discípulo amado'?",
-    "opciones": ["Juan", "Pedro", "Santiago", "Andrés"],
-    "respuesta": "Juan",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál de los siguientes fue un aporte de La Salle para la educación?",
+    "opciones": [
+      "Enseñanza simultánea",
+      "Educación musical avanzada",
+      "Enseñanza de idiomas clásicos"
+    ],
+    "respuesta": "Enseñanza simultánea"
   },
   {
-    "pregunta": "¿Cómo se llamaban los padres de Juan el Bautista?",
-    "opciones": ["Zacarías y Elisabet", "José y María", "Anás y Safira", "Elcana y Ana"],
-    "respuesta": "Zacarías y Elisabet",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál de las siguientes es una obra escrita por La Salle para los Hermanos?",
+    "opciones": [
+      "Colección de Trataditos",
+      "Diario de un Peregrino",
+      "Manual del Hermano Franciscano"
+    ],
+    "respuesta": "Colección de Trataditos"
   },
   {
-    "pregunta": "¿Qué mujer rompió un frasco de perfume sobre Jesús?",
-    "opciones": ["María de Betania", "Marta", "María Magdalena", "La Samaritana"],
-    "respuesta": "María de Betania",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Quién negó conocer a Jesús tres veces antes de que cantara el gallo?",
-    "opciones": ["Pedro", "Judas", "Tomás", "Andrés"],
-    "respuesta": "Pedro",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Qué apóstol fue martirizado boca abajo en una cruz?",
-    "opciones": ["Pedro", "Juan", "Santiago", "Pablo"],
-    "respuesta": "Pedro",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Qué libro de la Biblia no menciona el nombre de Dios?",
-    "opciones": ["Ester", "Rut", "Cantares", "Eclesiastés"],
-    "respuesta": "Ester",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Cuál es el último libro del Antiguo Testamento?",
-    "opciones": ["Malaquías", "Zacarías", "Ageo", "Daniel"],
-    "respuesta": "Malaquías",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Qué profeta fue llevado al cielo en un torbellino?",
-    "opciones": ["Elías", "Eliseo", "Ezequiel", "Daniel"],
-    "respuesta": "Elías",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Qué evangelio contiene el Sermón del Monte?",
-    "opciones": ["Mateo", "Marcos", "Lucas", "Juan"],
-    "respuesta": "Mateo",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Qué es el 'Shema' en la tradición judía?",
-    "opciones": ["Una oración central", "Un ritual de purificación", "Una profecía", "Un libro sagrado"],
-    "respuesta": "Una oración central",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Cuántas veces cayó Jesús según la tradición del Vía Crucis?",
-    "opciones": ["3", "7", "1", "5"],
-    "respuesta": "3",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿Cuál fue el castigo de Ananías y Safira por mentir?",
-    "opciones": ["Murieron inmediatamente", "Fueron expulsados", "Fueron azotados", "Perdieron sus bienes"],
-    "respuesta": "Murieron inmediatamente",
-    "nivel": "dificil"
-  },
-  {
-    "pregunta": "¿A quién se le apareció Jesús en el camino a Damasco?",
-    "opciones": ["Saulo", "Felipe", "Pedro", "Simón"],
-    "respuesta": "Saulo",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál es la obra más extensa de La Salle y cuándo fue publicada?",
+    "opciones": [
+      "Los deberes del cristiano, publicada en 1703",
+      "Meditaciones diarias, publicada en 1708",
+      "Vida de los Santos, publicada en 1701"
+    ],
+    "respuesta": "Los deberes del cristiano, publicada en 1703"
   },
 
-  {
-    "pregunta": "¿Quién interpretó los sueños del faraón en Egipto?",
-    "opciones": ["José", "Moisés", "Daniel", "Aarón"],
-    "respuesta": "José",
-    "nivel": "dificil"
+    {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es la fiesta oficial de San Juan Bautista de La Salle en la Iglesia y en el Instituto?",
+    "opciones": ["7 de abril en la Iglesia y 15 de mayo en el Instituto", "24 de mayo en ambos", "8 de diciembre en la Iglesia y 25 de marzo en el Instituto"],
+    "respuesta": "7 de abril en la Iglesia y 15 de mayo en el Instituto"
   },
   {
-    "pregunta": "¿Quién escribió la mayoría de los Salmos?",
-    "opciones": ["David", "Salomón", "Asaf", "Moisés"],
-    "respuesta": "David",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuándo celebró La Salle su última misa?",
+    "opciones": ["19 de marzo de 1719", "7 de abril de 1719", "25 de marzo de 1718"],
+    "respuesta": "19 de marzo de 1719"
   },
   {
-    "pregunta": "¿Cuál era la profesión de Nehemías?",
-    "opciones": ["Copero del rey", "Profeta", "Carpintero", "Sacerdote"],
-    "respuesta": "Copero del rey",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿En qué fecha redactó su testamento San Juan Bautista de La Salle?",
+    "opciones": ["3 de abril de 1719", "15 de marzo de 1719", "21 de marzo de 1718"],
+    "respuesta": "3 de abril de 1719"
   },
   {
-    "pregunta": "¿Qué profeta desafió a los profetas de Baal en el monte Carmelo?",
-    "opciones": ["Elías", "Eliseo", "Isaías", "Oseas"],
-    "respuesta": "Elías",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál fue la fecha de la muerte de San Juan Bautista de La Salle?",
+    "opciones": ["7 de abril de 1719", "5 de mayo de 1719", "9 de abril de 1720"],
+    "respuesta": "7 de abril de 1719"
   },
   {
-    "pregunta": "¿Qué profeta fue lanzado al foso de los leones?",
-    "opciones": ["Daniel", "Jeremías", "Ezequiel", "Habacuc"],
-    "respuesta": "Daniel",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿A qué edad murió San Juan Bautista de La Salle?",
+    "opciones": ["68 años", "72 años", "63 años"],
+    "respuesta": "68 años"
   },
   {
-    "pregunta": "¿Cuántas plagas envió Dios sobre Egipto?",
-    "opciones": ["10", "7", "12", "5"],
-    "respuesta": "10",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuáles fueron las últimas palabras de San Juan Bautista de La Salle?",
+    "opciones": [
+      "\"Adoro en toda la voluntad de Dios para conmigo\"",
+      "\"Gracias por todo, Señor\"",
+      "\"Jesús, en tus manos encomiendo mi espíritu\""
+    ],
+    "respuesta": "\"Adoro en toda la voluntad de Dios para conmigo\""
   },
   {
-    "pregunta": "¿Qué rey escribió el libro de Eclesiastés?",
-    "opciones": ["Salomón", "David", "Rehoboam", "Josías"],
-    "respuesta": "Salomón",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Qué recomendó La Salle a los Hermanos antes de morir?",
+    "opciones": [
+      "Ser fieles a la Iglesia y mantenerse unidos",
+      "Seguir enseñando música sacra",
+      "Viajar por el mundo a evangelizar"
+    ],
+    "respuesta": "Ser fieles a la Iglesia y mantenerse unidos"
   },
   {
-    "pregunta": "¿Qué mujer fue resucitada por Pedro en Joppe?",
-    "opciones": ["Tabita", "Lidia", "Priscila", "Sara"],
-    "respuesta": "Tabita",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Quién fue el sucesor de San Juan Bautista de La Salle?",
+    "opciones": ["Hermano Bartolomé", "Hermano Nicolás", "Hermano Rafael"],
+    "respuesta": "Hermano Bartolomé"
   },
   {
-    "pregunta": "¿Qué discípulo fue conocido por su incredulidad?",
-    "opciones": ["Tomás", "Pedro", "Juan", "Santiago"],
-    "respuesta": "Tomás",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el nombre oficial de los Hermanos de La Salle?",
+    "opciones": [
+      "Hermanos de las Escuelas Cristianas",
+      "Hermanos Educadores de Cristo",
+      "Hermanos del Instituto Lasallista"
+    ],
+    "respuesta": "Hermanos de las Escuelas Cristianas"
   },
   {
-    "pregunta": "¿Dónde ocurrió el primer milagro de Jesús?",
-    "opciones": ["Caná", "Jerusalén", "Nazaret", "Betania"],
-    "respuesta": "Caná",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuántos Hermanos y escuelas había a la muerte de La Salle?",
+    "opciones": ["100 Hermanos y 25 Escuelas", "50 Hermanos y 10 Escuelas", "120 Hermanos y 40 Escuelas"],
+    "respuesta": "100 Hermanos y 25 Escuelas"
+  },
+    {
+    "nivel": "facil",
+    "pregunta": "¿Qué Papa aprobó el nuevo Instituto de los Hermanos de las Escuelas Cristianas y en qué fecha?",
+    "opciones": ["Papa Benedicto XIII, el 26 de enero de 1725", "Papa León XIII, el 24 de mayo de 1900", "Papa Pío XII, el 15 de mayo de 1950"],
+    "respuesta": "Papa Benedicto XIII, el 26 de enero de 1725"
   },
   {
-    "pregunta": "¿Quién ayudó a cargar la cruz de Jesús?",
-    "opciones": ["Simón de Cirene", "José de Arimatea", "Juan", "Pedro"],
-    "respuesta": "Simón de Cirene",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Quién canonizó a San Juan Bautista de La Salle y en qué fecha?",
+    "opciones": ["Papa León XIII, el 24 de mayo de 1900", "Papa Pío XII, el 15 de mayo de 1950", "Papa Francisco, el 7 de abril de 2019"],
+    "respuesta": "Papa León XIII, el 24 de mayo de 1900"
   },
   {
-    "pregunta": "¿Qué hizo Jesús justo antes de resucitar a Lázaro?",
-    "opciones": ["Lloró", "Oró", "Ayunó", "Cantó"],
-    "respuesta": "Lloró",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿En qué año fue proclamado Patrono Universal de los Educadores San Juan Bautista de La Salle?",
+    "opciones": ["1950", "1900", "1725"],
+    "respuesta": "1950"
   },
   {
-    "pregunta": "¿Cuál es el mandamiento más importante según Jesús?",
-    "opciones": ["Amarás al Señor tu Dios", "No matarás", "No robarás", "Honra a tu padre y madre"],
-    "respuesta": "Amarás al Señor tu Dios",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Dónde se encuentra actualmente la Casa Generalicia de los Hermanos Lasallistas?",
+    "opciones": ["Roma, Italia", "Reims, Francia", "Madrid, España"],
+    "respuesta": "Roma, Italia"
   },
   {
-    "pregunta": "¿Qué hizo Jesús durante 40 días en el desierto?",
-    "opciones": ["Ayunó", "Predicó", "Escribió", "Construyó"],
-    "respuesta": "Ayunó",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llama el cuello blanco del hábito de los Hermanos?",
+    "opciones": ["Rabat", "Alba", "Clériman"],
+    "respuesta": "Rabat"
   },
   {
-    "pregunta": "¿Cuál fue el castigo de Caín por matar a Abel?",
-    "opciones": ["Ser errante en la tierra", "Muerte inmediata", "Enfermedad", "Pérdida de habla"],
-    "respuesta": "Ser errante en la tierra",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Quién fue el primer Hermano Lasallista Latinoamericano canonizado?",
+    "opciones": ["Santo Hermano Miguel Febres Cordero", "Santo Hermano Benildo", "Santo Hermano Salomón Leclerc"],
+    "respuesta": "Santo Hermano Miguel Febres Cordero"
   },
   {
-    "pregunta": "¿Qué discípulo fue llamado cuando estaba debajo de una higuera?",
-    "opciones": ["Natanael", "Felipe", "Simón", "Bartolomé"],
-    "respuesta": "Natanael",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Los Hermanos de La Salle son sacerdotes?",
+    "opciones": [
+      "No, son religiosos educadores",
+      "Sí, son sacerdotes de la orden franciscana",
+      "Algunos son sacerdotes, otros laicos"
+    ],
+    "respuesta": "No, son religiosos educadores"
   },
   {
-    "pregunta": "¿A qué ciudad fue enviado Jonás por Dios?",
-    "opciones": ["Nínive", "Tarsis", "Jerusalén", "Damasco"],
-    "respuesta": "Nínive",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuáles son los votos que hacen los Hermanos de La Salle?",
+    "opciones": [
+      "Asociación, Castidad, Pobreza, Obediencia y Estabilidad en el Instituto",
+      "Pobreza, Caridad, Ayuno y Evangelización",
+      "Servicio, Penitencia, Castidad y Oración"
+    ],
+    "respuesta": "Asociación, Castidad, Pobreza, Obediencia y Estabilidad en el Instituto"
   },
   {
-    "pregunta": "¿Qué animal habló en el Antiguo Testamento?",
-    "opciones": ["Una burra", "Un león", "Una serpiente", "Un cuervo"],
-    "respuesta": "Una burra",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Quién es el Superior General de los Hermanos de La Salle a nivel mundial y de qué país es?",
+    "opciones": ["Hermano Armin Luistro, de Filipinas", "Hermano Juan Pivaral, de Guatemala", "Hermano Santiago Torres, de México"],
+    "respuesta": "Hermano Armin Luistro, de Filipinas"
   },
   {
-    "pregunta": "¿Qué profeta vio un valle lleno de huesos secos?",
-    "opciones": ["Ezequiel", "Jeremías", "Isaías", "Amós"],
-    "respuesta": "Ezequiel",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuáles de los siguientes Hermanos han sido canonizados en la Iglesia?",
+    "opciones": [
+      "Hermano Benildo, Hermano Miguel Febres Cordero, Hermano Salomón Leclerc",
+      "Hermano José María, Hermano Andrés Ramírez, Hermano Tomás Cordero",
+      "Hermano Pablo, Hermano Nicolás Roland, Hermano Rafael Luis"
+    ],
+    "respuesta": "Hermano Benildo, Hermano Miguel Febres Cordero, Hermano Salomón Leclerc"
+  },
+
+    {
+    "nivel": "facil",
+    "pregunta": "¿Cuál de las siguientes es una característica del Santo Hermano Miguel Febres Cordero?",
+    "opciones": ["Buen Catequista", "Pintor clásico", "Inventor de instrumentos musicales"],
+    "respuesta": "Buen Catequista"
   },
   {
-    "pregunta": "¿Qué rey vio la escritura en la pared?",
-    "opciones": ["Belsasar", "Nabucodonosor", "Herodes", "Ahab"],
-    "respuesta": "Belsasar",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál de los siguientes es un Beato Lasallista?",
+    "opciones": ["Beatos Mártires de Rochefort", "San Francisco de Sales", "Beatos de Montserrat"],
+    "respuesta": "Beatos Mártires de Rochefort"
   },
   {
-    "pregunta": "¿Qué libro del Nuevo Testamento narra el nacimiento de la Iglesia?",
-    "opciones": ["Hechos", "Lucas", "Juan", "Romanos"],
-    "respuesta": "Hechos",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿En qué año llegaron los Hermanos de La Salle a tierras centroamericanas – panameñas?",
+    "opciones": ["1903 a Nicaragua y 1904 a Panamá", "1890 a Honduras y 1895 a Guatemala", "1910 a El Salvador y 1912 a Costa Rica"],
+    "respuesta": "1903 a Nicaragua y 1904 a Panamá"
   },
   {
-    "pregunta": "¿Quién fue apedreado por defender a Jesús ante el Sanedrín?",
-    "opciones": ["Esteban", "Jacobo", "Felipe", "Bernabé"],
-    "respuesta": "Esteban",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuáles países conforman el Distrito Lasallista de Centroamérica-Panamá?",
+    "opciones": ["Guatemala, Honduras, Nicaragua, Costa Rica, Panamá", "México, Guatemala, El Salvador, Panamá", "Colombia, Venezuela, Ecuador, Panamá"],
+    "respuesta": "Guatemala, Honduras, Nicaragua, Costa Rica, Panamá"
   },
   {
-    "pregunta": "¿Cuántos días estuvo Lázaro muerto antes de ser resucitado?",
-    "opciones": ["4", "3", "2", "1"],
-    "respuesta": "4",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿En cuántos países están presentes actualmente los Hermanos de La Salle?",
+    "opciones": ["80 países", "50 países", "100 países"],
+    "respuesta": "80 países"
   },
   {
-    "pregunta": "¿Qué apóstol tuvo una visión de un lienzo con animales?",
-    "opciones": ["Pedro", "Juan", "Pablo", "Tomás"],
-    "respuesta": "Pedro",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el lema de la familia Lasallista Mundial 2025?",
+    "opciones": [
+      "ADN Lasallista: Nuestro corazón está en las periferias",
+      "Unidos en fe y enseñanza",
+      "Educar para transformar el mundo"
+    ],
+    "respuesta": "ADN Lasallista: Nuestro corazón está en las periferias"
   },
   {
-    "pregunta": "¿Cuál es el fruto del Espíritu mencionado en Gálatas 5:22?",
-    "opciones": ["Amor", "Fe", "Templanza", "Todas las anteriores"],
-    "respuesta": "Todas las anteriores",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuáles son algunos de los valores de la estrella lasallista?",
+    "opciones": ["Fe, Fraternidad, Servicio, Justicia y Compromiso", "Amor, Paz, Sabiduría, Esperanza", "Lealtad, Valentía, Esfuerzo, Unidad"],
+    "respuesta": "Fe, Fraternidad, Servicio, Justicia y Compromiso"
   },
   {
-    "pregunta": "¿Qué nombre tenía Abraham antes de que Dios se lo cambiara?",
-    "opciones": ["Abram", "Abel", "Adán", "Arán"],
-    "respuesta": "Abram",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el nombre y nacionalidad del actual Hermano Provincial – Visitador de Centroamérica-Panamá?",
+    "opciones": [
+      "Hermano Manuel Orozco Calderón, costarricense",
+      "Hermano Pedro Rodríguez Pérez, panameño",
+      "Hermano Juan Carlos Pivaral, guatemalteco"
+    ],
+    "respuesta": "Hermano Manuel Orozco Calderón, costarricense"
   },
   {
-    "pregunta": "¿Qué mujer es conocida por ser madre de Samuel?",
-    "opciones": ["Ana", "Sara", "Raquel", "Débora"],
-    "respuesta": "Ana",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿A qué Región pertenece Centroamérica – Panamá?",
+    "opciones": ["RELAL - Región Latinoamericana Lasallista", "RELEM - Región Europa y Mediterráneo", "RELAN - Región Norteamericana"],
+    "respuesta": "RELAL - Región Latinoamericana Lasallista"
   },
   {
-    "pregunta": "¿Cuál fue el primer milagro de Eliseo?",
-    "opciones": ["Separar las aguas del Jordán", "Curar lepra", "Multiplicar aceite", "Resucitar un niño"],
-    "respuesta": "Separar las aguas del Jordán",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Dónde se encuentra la sede de la RELAL?",
+    "opciones": ["Colombia", "México", "Argentina"],
+    "respuesta": "Colombia"
+  },
+    {
+    "nivel": "facil",
+    "pregunta": "¿Qué significa la frase “Indivisa Manet”?",
+    "opciones": ["Permanezcan unidos", "Dios está con nosotros", "Siempre fieles"],
+    "respuesta": "Permanezcan unidos"
   },
   {
-    "pregunta": "¿Quién era el sumo sacerdote cuando Jesús fue juzgado?",
-    "opciones": ["Caifás", "Anás", "Zacarías", "Leví"],
-    "respuesta": "Caifás",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿De qué enfermedad murió San Juan Bautista de La Salle?",
+    "opciones": ["Reumatismo", "Tuberculosis", "Cáncer"],
+    "respuesta": "Reumatismo"
   },
   {
-    "pregunta": "¿Qué discípulo fue un recaudador de impuestos?",
-    "opciones": ["Mateo", "Lucas", "Bartolomé", "Andrés"],
-    "respuesta": "Mateo",
-    "nivel": "dificil"
+    "nivel": "facil",
+    "pregunta": "¿Cómo se llama la región del sur de Francia donde se refugió La Salle en 1714?",
+    "opciones": ["Parmenia", "Lourdes", "Marsella"],
+    "respuesta": "Parmenia"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué significa la expresión latina “Signum Fidei”?",
+    "opciones": ["Signo de fe", "Dios es amor", "Camino de verdad"],
+    "respuesta": "Signo de fe"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es la frase que caracteriza a los Lasallistas al iniciar una oración o reunión?",
+    "opciones": [
+      "Acordémonos de que estamos en la Santa Presencia de Dios",
+      "Que el Señor bendiga este momento",
+      "En el nombre del Padre, del Hijo y del Espíritu Santo"
+    ],
+    "respuesta": "Acordémonos de que estamos en la Santa Presencia de Dios"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es la frase de saludo usada por los Hermanos en las instituciones educativas?",
+    "opciones": [
+      "Viva Jesús en nuestros corazones… por siempre",
+      "Dios te bendiga hermano",
+      "Paz y bien para todos"
+    ],
+    "respuesta": "Viva Jesús en nuestros corazones… por siempre"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el nombre y nacionalidad del director de la comunidad de Hermanos?",
+    "opciones": [
+      "Hno. Juan Carlos Pivaral, guatemalteco",
+      "Hno. Rafael López, mexicano",
+      "Hno. Manuel Calderón, costarricense"
+    ],
+    "respuesta": "Hno. Juan Carlos Pivaral, guatemalteco"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuáles son los colores de la bandera lasallista de Centroamérica – Panamá y por qué se usan?",
+    "opciones": [
+      "Rojo, blanco y azul; porque representan a toda Centroamérica – Panamá",
+      "Verde, blanco y rojo; por la esperanza y la unidad",
+      "Azul, amarillo y blanco; por la fe y el servicio"
+    ],
+    "respuesta": "Rojo, blanco y azul; porque representan a toda Centroamérica – Panamá"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el espíritu del Instituto de La Salle?",
+    "opciones": [
+      "Espíritu de fe y celo",
+      "Espíritu de caridad y oración",
+      "Espíritu de sabiduría y paz"
+    ],
+    "respuesta": "Espíritu de fe y celo"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es la primera y principal regla del Instituto de los Hermanos de La Salle?",
+    "opciones": ["El Evangelio", "La obediencia", "La humildad"],
+    "respuesta": "El Evangelio"
+  },
+
+    {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el nombre del Hermano martirizado en Huehuetenango, Guatemala?",
+    "opciones": ["Hermano Santiago Miller", "Hermano Francisco Boniche", "Hermano Juan Carlos Pivaral"],
+    "respuesta": "Hermano Santiago Miller"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántas obras lasallistas hay en el distrito Centroamérica – Panamá?",
+    "opciones": ["30 obras", "15 obras", "50 obras"],
+    "respuesta": "30 obras"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántas universidades hay en el distrito y en qué países están?",
+    "opciones": ["2 universidades, en Nicaragua y Costa Rica", "3 universidades, en Guatemala, El Salvador y Honduras", "1 universidad, en Panamá"],
+    "respuesta": "2 universidades, en Nicaragua y Costa Rica"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué tipo de lectura se usaba para enseñar a leer a los niños en la época de La Salle?",
+    "opciones": ["Lectura en latín", "Lectura en francés clásico", "Lectura en griego antiguo"],
+    "respuesta": "Lectura en latín"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué método introdujo La Salle para enseñar a leer a los niños?",
+    "opciones": ["Lectura en el propio idioma", "Lectura con símbolos y gestos", "Lectura en inglés eclesiástico"],
+    "respuesta": "Lectura en el propio idioma"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿A qué año se remontan las Reglas de los Hermanos de las Escuelas Cristianas?",
+    "opciones": ["1705", "1699", "1719"],
+    "respuesta": "1705"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántas cartas de Juan Bautista de La Salle se han encontrado?",
+    "opciones": ["89 cartas", "150 cartas", "65 cartas"],
+    "respuesta": "89 cartas"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué fiesta religiosa se celebra el día que los Hermanos recibieron la bula de aprobación?",
+    "opciones": ["La Asunción", "Pentecostés", "Corpus Christi"],
+    "respuesta": "La Asunción"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿En qué año fue declarado Venerable San Juan Bautista de La Salle?",
+    "opciones": ["1873", "1725", "1900"],
+    "respuesta": "1873"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Qué Papa canonizó a San Juan Bautista de La Salle?",
+    "opciones": ["León XIII", "Pío XII", "Juan Pablo II"],
+    "respuesta": "León XIII"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Dónde está ubicada la iglesia dedicada a San Juan Bautista de La Salle en París?",
+    "opciones": [
+      "Cerca de la antigua casa de Vaugirard",
+      "Frente al río Sena",
+      "A un costado de Notre Dame"
+    ],
+    "respuesta": "Cerca de la antigua casa de Vaugirard"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál fue el país de origen del primer Superior General no francés?",
+    "opciones": ["Estados Unidos", "Canadá", "México"],
+    "respuesta": "Estados Unidos"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuántos milagros se reconocieron para la beatificación de La Salle?",
+    "opciones": ["3 milagros", "2 milagros", "5 milagros"],
+    "respuesta": "3 milagros"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quiénes conforman la Comunidad de Animación Distrital de Centroamérica – Panamá?",
+    "opciones": [
+      "Hno. Manuel Orozco Calderón, Hno. Nelson Flavio Saavedra y Hno. Francisco Boniche",
+      "Hno. Santiago Miller, Hno. Rafael Luis y Hno. Pedro Roure",
+      "Hno. Miguel Cordero, Hno. Salomón Leclerc y Hno. Kevin Cruz"
+    ],
+    "respuesta": "Hno. Manuel Orozco Calderón, Hno. Nelson Flavio Saavedra y Hno. Francisco Boniche"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Quiénes conforman la comunidad de Hermanos de La Antigua Guatemala?",
+    "opciones": [
+      "Hno. Juan Carlos Santos Pivaral, Hno. Pedro Roure Rabasseda, Hno. Daniel de Jesús Urbina, Hno. Kevin Cruz, Hno. Ludwing Chopén",
+      "Hno. Armin Luistro, Hno. Manuel Orozco y Hno. Martín Digilio",
+      "Hno. Rafael Luis, Hno. Andrés Molina y Hno. Mateo Castellón"
+    ],
+    "respuesta": "Hno. Juan Carlos Santos Pivaral, Hno. Pedro Roure Rabasseda, Hno. Daniel de Jesús Urbina, Hno. Kevin Cruz, Hno. Ludwing Chopén"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿En qué año fue fundado el Colegio La Salle de Antigua Guatemala?",
+    "opciones": ["1963", "1950", "1971"],
+    "respuesta": "1963"
+  },
+  {
+    "nivel": "facil",
+    "pregunta": "¿Cuál es el nombre del Hermano Consejero General de la Región Latinoamericana Lasallista?",
+    "opciones": ["Hno. Martín Digilio, argentino", "Hno. Francisco Boniche, nicaragüense", "Hno. Pedro Roure, español"],
+    "respuesta": "Hno. Martín Digilio, argentino"
   }
-
-
 ]
